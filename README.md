@@ -1,4 +1,11 @@
 # proyeto-INCOGNITO
+Tomalá Milena
+Paladines Mero J
+Santillán Janny
+Bacusoy Maily
+Herrera Lucy
+Aguiar Adubel
+-------------------
 Tu identidad es privada, tu voz no tiene que serlo.
 
 1. Descripción del proyecto
