@@ -6,8 +6,6 @@ Bacusoy Maily,
 Herrera Lucy,
 Aguiar Adubel
 -------------------
-Tu identidad es privada, tu voz no tiene que serlo.
-
 1. Descripción del proyecto
 INCOGNITO es una plataforma web desarrollada con Django que busca ofrecer a los adolescentes un 
 espacio digital donde puedan expresarse libremente, compartir experiencias, comunicar sus inquietudes 
