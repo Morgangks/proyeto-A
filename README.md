@@ -25,11 +25,11 @@ experiencias y preocupaciones sin temor a ser juzgados.
  
 El proyecto busca:
  
-1. Brindar un espacio de expresión anónima.
-2. Facilitar la comunicación entre adolescentes.
-3. Permitir compartir experiencias y opiniones personales.
-4. Fomentar la empatía y el respeto hacia diferentes perspectivas.
-5. Evitar que el miedo a las críticas impida que los jóvenes se expresen.
+-Brindar un espacio de expresión anónima.
+- Facilitar la comunicación entre adolescentes.
+-Permitir compartir experiencias y opiniones personales.
+- Fomentar la empatía y el respeto hacia diferentes perspectivas.
+- Evitar que el miedo a las críticas impida que los jóvenes se expresen.
  
 2. Características principales del sitio
    
